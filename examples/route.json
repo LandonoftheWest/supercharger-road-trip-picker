@@ -1,0 +1,55 @@
+{
+  "_comment": "EXAMPLE DATA only. Site names, mile markers, and stall counts are for demonstration. This is not a live listing from Tesla's Find Us map (tesla.com/findus).",
+  "route_name": "Example: Front Range to Four Corners",
+  "origin": {
+    "name": "Example start: Denver, CO",
+    "mile": 0
+  },
+  "destination": {
+    "name": "Example end: Farmington, NM",
+    "mile": 390
+  },
+  "max_range_miles": 150,
+  "candidates": [
+    {
+      "name": "Example: Idaho Springs, CO",
+      "mile": 32,
+      "stalls": 8
+    },
+    {
+      "name": "Example: Silverthorne, CO",
+      "mile": 70,
+      "stalls": 12
+    },
+    {
+      "name": "Example: Vail, CO",
+      "mile": 100,
+      "stalls": 8
+    },
+    {
+      "name": "Example: Glenwood Springs, CO",
+      "mile": 160,
+      "stalls": 10
+    },
+    {
+      "name": "Example: Rifle, CO",
+      "mile": 200,
+      "stalls": 8
+    },
+    {
+      "name": "Example: Grand Junction, CO",
+      "mile": 250,
+      "stalls": 16
+    },
+    {
+      "name": "Example: Montrose, CO",
+      "mile": 310,
+      "stalls": 8
+    },
+    {
+      "name": "Example: Cortez, CO",
+      "mile": 360,
+      "stalls": 8
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "_comment": "EXAMPLE DATA only. A sample list of Superchargers already visited, used to prefer new stops for variety.",
+  "visited": [
+    "Example: Silverthorne, CO",
+    "Example: Glenwood Springs, CO",
+    "Example: Grand Junction, CO"
+  ]
+}
